@@ -1,0 +1,10 @@
+{
+  "name": "ماتریکس مسنجر",
+  "description": "یک پیام رسان حرفه ای برای گیمرها، مجهز به هوش مصنوعی جمینای با قابلیت چت صوتی.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera",
+    "geolocation",
+    "display-capture"
+  ]
+}

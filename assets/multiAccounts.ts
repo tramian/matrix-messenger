@@ -1,0 +1,3 @@
+export const multiAccountUsernames = [
+    'reza','ghasem','masoud','jasem','morteza','majid','mori','mostafa','morghabi','sahar','samereh','elham','travianvianking','hamid','sara','elnaz','jaber','davood','sanaz','ali','amir','Killer','kazem','mojtaba','laleh','mirza','king','traviani','golpesar','amirtexa','antrigir','bomb','booogh','Samira','shazdeh','shahram','saeed','saeid','joojoo','mona','mohammad','amin','rezahcs','dariush','moein','ebi','edris','texas','kingmax','mehdi','mojgan','peyman','abdollah','taksavar','takdll','travian100100','masoudx','alireza','javad','mohamad','javid','jigar','LOver','Dance','traviano','teravian','dehghan','soodabeh','somayeh','solmaz','kambiz','mordab','m@rd'
+];
